@@ -31,7 +31,7 @@ class _MyWidgetState extends State<MyWidget> {
                   ElevatedButton(
                     onPressed: () {
                       setState(() {
-                        compteur++;
+                        compteur--;
                       });
                     },
                     child: Text("-"),
