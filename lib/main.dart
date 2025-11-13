@@ -28,35 +28,31 @@ class _MyWidgetState extends State<MyWidget> {
                 mainAxisAlignment: MainAxisAlignment.center,
 
                 children: [
-                  ElevatedButton(
+                  IconButton(
                     onPressed: () {
                       setState(() {
                         compteur--;
                       });
                     },
-                    child: Text("-"),
+                    icon: Icon(Icons.remove),
                   ),
-
-                  // bouton decrementer
                   SizedBox(width: 10),
-                  ElevatedButton(
+                  IconButton(
                     onPressed: () {
                       setState(() {
                         compteur = 0;
                       });
                     },
-                    child: Text("rénitialiser"),
+                    icon: Icon(Icons.restart_alt),
                   ),
-
-                  //bouton renitialiser
                   SizedBox(width: 10),
-                  ElevatedButton(
+                  IconButton(
                     onPressed: () {
                       setState(() {
                         compteur++;
                       });
                     },
-                    child: Text("+"),
+                    icon: Icon(Icons.add),
                   ),
                 ],
               ),
