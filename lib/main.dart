@@ -24,33 +24,41 @@ class _MyWidgetState extends State<MyWidget> {
               Text("Atelier 4 - StatefulWidget"),
               Text("la valeur du compteur est : $compteur"),
 
-              ElevatedButton(
-                onPressed: () {
-                  setState(() {
-                    compteur++;
-                  });
-                },
-                child: Text("Incrementer"),
-              ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
 
-              // bouton decrementer
-              ElevatedButton(
-                onPressed: () {
-                  setState(() {
-                    compteur--;
-                  });
-                },
-                child: Text("décrémenter"),
-              ),
+                children: [
+                  ElevatedButton(
+                    onPressed: () {
+                      setState(() {
+                        compteur++;
+                      });
+                    },
+                    child: Text("-"),
+                  ),
 
-              //bouton renitialiser
-              ElevatedButton(
-                onPressed: () {
-                  setState(() {
-                    compteur = 0;
-                  });
-                },
-                child: Text("rénitialiser"),
+                  // bouton decrementer
+                  SizedBox(width: 10),
+                  ElevatedButton(
+                    onPressed: () {
+                      setState(() {
+                        compteur = 0;
+                      });
+                    },
+                    child: Text("rénitialiser"),
+                  ),
+
+                  //bouton renitialiser
+                  SizedBox(width: 10),
+                  ElevatedButton(
+                    onPressed: () {
+                      setState(() {
+                        compteur++;
+                      });
+                    },
+                    child: Text("+"),
+                  ),
+                ],
               ),
             ],
           ),
